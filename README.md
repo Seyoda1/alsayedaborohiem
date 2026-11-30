@@ -1,69 +1,61 @@
 # 👋 Hi, I'm Al Sayed Ibrahiem Rohiem
 
-### 💻 Back-End Developer | Problem Solver
+### 💻 Full-Stack Developer | Back-End Focused
 
-I'm a Back-End Developer currently building my fundamentals
-in back-end development and improving my problem-solving skills.
+I'm a Full-Stack Developer interested in building web applications, with a strong focus on back-end development, particularly Node.js.
 
-I'm exploring different back-end technologies and frameworks
-while focusing on writing clean, efficient, and maintainable code.
+I enjoy writing code, working with databases, solving problems, and learning how to build reliable and maintainable applications.
+
+---
+
+## 💻 Development
+
+### Back-End
+- Node.js
+- PHP
+- Laravel
+- MySQL
+- RESTful APIs
+- Authentication & Authorization
+- CRUD Operations
+
+### Front-End
+- HTML
+- CSS
+- JavaScript
+- Bootstrap
+
+### Programming & Problem Solving
+- C++
+- Object-Oriented Programming (OOP)
+- Data Structures & Algorithms
+- Competitive Programming
+
+### Tools
+- Git
+- GitHub
+- VS Code
 
 ---
 
 ## 🧠 Problem Solving
 
-I regularly practice programming problems to improve my
-problem-solving, algorithms, and data structures skills.
-
-- 🧩 Algorithms
-- 🌳 Data Structures
-- 💻 Competitive Programming
-- 🏆 Problem Solving
-
----
-
-## 💻 Back-End
-
-Currently learning and exploring:
-
-- Server-Side Development
-- Databases
-- Authentication & Authorization
-- RESTful Applications
-- CRUD Operations
-- OOP
-- Algorithms & Data Structures
-
----
-
-## 🛠️ Technologies
-
-### Languages
-`PHP` `JavaScript` `C++`
-
-### Database
-`MySQL`
-
-### Front-End
-`HTML` `CSS` `Bootstrap`
-
-### Tools
-`Git` `GitHub` `VS Code`
+I regularly practice competitive programming to improve my problem-solving skills and strengthen my understanding of algorithms and data structures.
 
 ---
 
 ## 🚀 Currently Learning
 
-I'm currently focusing on strengthening my Back-End fundamentals
-and exploring different technologies and frameworks to find
-the best fit for my development path.
+- Node.js
+- Back-End Development
+- Building Web Applications
+- Improving Problem-Solving Skills
 
 ---
 
 ## 🎯 Goals
 
-- Become a strong Back-End Developer
-- Improve problem-solving skills
-- Master Data Structures & Algorithms
-- Build real-world applications
-- Choose and specialize in a Back-End framework
+- Build real-world web applications
+- Strengthen my back-end development skills
+- Improve my problem-solving skills
+- Keep learning and exploring new technologies
