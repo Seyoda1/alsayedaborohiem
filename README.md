@@ -2,60 +2,48 @@
 
 ### 💻 Full-Stack Developer | Back-End Focused
 
-I'm a Full-Stack Developer interested in building web applications, with a strong focus on back-end development, particularly Node.js.
+I'm a Full-Stack Developer interested in building web applications, with a particular interest in Back-End Development using Node.js.
 
-I enjoy writing code, working with databases, solving problems, and learning how to build reliable and maintainable applications.
+I enjoy solving problems, working with databases, and building applications while continuously improving my development skills.
 
 ---
 
-## 💻 Development
+### 🛠️ Technologies & Tools
 
-### Back-End
-- Node.js
-- PHP
-- Laravel
-- MySQL
-- RESTful APIs
-- Authentication & Authorization
-- CRUD Operations
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,nodejs,php,laravel,mysql,html,css,bootstrap,cpp,git,github,vscode" />
+</p>
 
-### Front-End
-- HTML
-- CSS
-- JavaScript
-- Bootstrap
+---
 
-### Programming & Problem Solving
-- C++
-- Object-Oriented Programming (OOP)
-- Data Structures & Algorithms
+### 🧠 Problem Solving
+
 - Competitive Programming
-
-### Tools
-- Git
-- GitHub
-- VS Code
+- Data Structures & Algorithms
+- C++
+- Problem Solving
 
 ---
 
-## 🧠 Problem Solving
-
-I regularly practice competitive programming to improve my problem-solving skills and strengthen my understanding of algorithms and data structures.
-
----
-
-## 🚀 Currently Learning
+### 🚀 Currently Focusing On
 
 - Node.js
 - Back-End Development
 - Building Web Applications
-- Improving Problem-Solving Skills
+- Problem Solving
 
 ---
 
-## 🎯 Goals
+### 📫 Connect With Me
 
-- Build real-world web applications
-- Strengthen my back-end development skills
-- Improve my problem-solving skills
-- Keep learning and exploring new technologies
+<p align="left">
+  <a href="https://github.com/Seyoda1">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/ai-sayed-ibrahiem">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://codeforces.com/profile/alsayedaboroheem">
+    <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
+  </a>
+</p>
