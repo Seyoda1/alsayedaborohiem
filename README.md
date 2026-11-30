@@ -12,6 +12,12 @@
   <a href="https://codeforces.com/profile/alsayedaboroheem">
     <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
   </a>
+  <a href="https://wa.me/201551749160">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  </a>
+  <a href="mailto:alsayedaboroheem@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
 
 I'm a Full-Stack Developer interested in building web applications, with a particular interest in Back-End Development using Node.js.
